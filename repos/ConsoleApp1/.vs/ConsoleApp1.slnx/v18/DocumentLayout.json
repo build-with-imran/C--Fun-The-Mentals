@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\admin\\source\\repos\\consoleapp1\\consoleapp2\\reversenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\reversenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\admin\\source\\repos\\consoleapp1\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
+              "Title": "reversenum.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\reversenum.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\reversenum.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\reversenum.cs",
+              "RelativeToolTip": "ConsoleApp2\\reversenum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T03:57:16.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Temp.cs",
               "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\Temp.cs",
               "RelativeDocumentMoniker": "ConsoleApp2\\Temp.cs",
@@ -35,7 +52,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
