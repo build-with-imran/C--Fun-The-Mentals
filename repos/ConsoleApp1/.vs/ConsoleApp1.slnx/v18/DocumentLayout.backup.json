@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\admin\\source\\repos\\consoleapp1\\consoleapp2\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\admin\\source\\repos\\consoleapp1\\consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\admin\\source\\repos\\consoleapp1\\consoleapp2\\consoleapp2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\consoleapp2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|c:\\users\\admin\\source\\repos\\consoleapp1\\consoleapp2\\oddeven.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B3479A8-117D-4E1E-9D4B-46908C23500B}|ConsoleApp2\\ConsoleApp2.csproj|solutionrelative:consoleapp2\\oddeven.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Temp.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\Temp.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Temp.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\Temp.cs*",
+              "RelativeToolTip": "ConsoleApp2\\Temp.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T03:30:49.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleApp2",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\ConsoleApp2.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp2\\ConsoleApp2.csproj",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\ConsoleApp2.csproj",
+              "RelativeToolTip": "ConsoleApp2\\ConsoleApp2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-08T03:30:14.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\Program.cs",
+              "RelativeToolTip": "ConsoleApp2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T03:26:06.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OddEven.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\OddEven.cs",
+              "RelativeDocumentMoniker": "ConsoleApp2\\OddEven.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\ConsoleApp1\\ConsoleApp2\\OddEven.cs",
+              "RelativeToolTip": "ConsoleApp2\\OddEven.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T03:17:09.639Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
